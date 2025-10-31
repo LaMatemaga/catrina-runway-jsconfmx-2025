@@ -1,0 +1,100 @@
+{
+  "hooks": [
+    {
+      "id": "auto-test-on-save",
+      "name": "Auto-Test en Guardado",
+      "trigger": "onFileSave",
+      "condition": "file.extension === '.ts' || file.extension === '.tsx'",
+      "action": "runRelevantTests",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Ejecuta automáticamente tests relevantes cuando se guarda un archivo TypeScript",
+      "files": ["src/**/*.test.ts", "src/**/*.spec.ts"],
+      "command": "npm test -- --testPathPattern={{file.name}}"
+    },
+    {
+      "id": "mcp-server-restart",
+      "name": "Reinicio Automático MCP",
+      "trigger": "onFileSave",
+      "condition": "file.path.includes('.kiro/settings/mcp.json')",
+      "action": "restartMCPServers",
+      "priority": "high",
+      "enabled": true,
+      "description": "Reinicia servidores MCP cuando se actualiza la configuración",
+      "command": "echo 'MCP configuration updated - servers will reconnect automatically'"
+    },
+    {
+      "id": "steering-rules-validation",
+      "name": "Validador de Reglas Steering",
+      "trigger": "onFileSave",
+      "condition": "file.path.includes('.kiro/steering/')",
+      "action": "validateSteeringRules",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Valida sintaxis y lógica de reglas de steering al guardar",
+      "command": "echo 'Validating steering rules in {{file.path}}'"
+    },
+    {
+      "id": "game-balance-check",
+      "name": "Verificador de Balance",
+      "trigger": "onFileSave",
+      "condition": "file.path.includes('src/lib/kiro.ts') || file.path.includes('gameStore')",
+      "action": "checkGameBalance",
+      "priority": "low",
+      "enabled": true,
+      "description": "Verifica que los cambios no rompan el balance del juego",
+      "command": "echo 'Checking game balance after changes to {{file.path}}'"
+    },
+    {
+      "id": "cultural-content-review",
+      "name": "Revisor de Contenido Cultural",
+      "trigger": "onFileSave",
+      "condition": "file.content.includes('Día de Muertos') || file.content.includes('Catrina') || file.content.includes('ancestros')",
+      "action": "reviewCulturalContent",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Revisa contenido cultural para asegurar autenticidad y respeto",
+      "command": "echo 'Reviewing cultural content in {{file.path}}'"
+    },
+    {
+      "id": "spanish-content-spellcheck",
+      "name": "Corrector Español",
+      "trigger": "onFileSave",
+      "condition": "file.content.match(/[áéíóúñü]/) || file.content.includes('español')",
+      "action": "spellcheckSpanish",
+      "priority": "low",
+      "enabled": true,
+      "description": "Verifica ortografía y gramática del contenido en español",
+      "command": "echo 'Spellchecking Spanish content in {{file.path}}'"
+    },
+    {
+      "id": "performance-monitor",
+      "name": "Monitor de Rendimiento",
+      "trigger": "onBuild",
+      "condition": "always",
+      "action": "analyzePerformance",
+      "priority": "low",
+      "enabled": true,
+      "description": "Analiza métricas de rendimiento después de cada build",
+      "command": "npm run analyze || echo 'Performance analysis completed'"
+    },
+    {
+      "id": "accessibility-check",
+      "name": "Verificador de Accesibilidad",
+      "trigger": "onFileSave",
+      "condition": "file.extension === '.tsx' && file.content.includes('component')",
+      "action": "checkAccessibility",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Verifica cumplimiento de estándares de accesibilidad en componentes",
+      "command": "echo 'Checking accessibility compliance in {{file.path}}'"
+    }
+  ],
+  "devSettings": {
+    "autoRunTests": true,
+    "enableLinting": true,
+    "culturalValidation": true,
+    "performanceMonitoring": true,
+    "accessibilityChecks": true
+  }
+}

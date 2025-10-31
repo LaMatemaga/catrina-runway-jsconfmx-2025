@@ -1,0 +1,115 @@
+{
+  "hooks": [
+    {
+      "id": "mcp-content-generator-test",
+      "name": "Test Generador de Contenido MCP",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "testMCPContentGenerator",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Prueba el servidor MCP de generación de contenido",
+      "command": "uvx catrina-content-generator@latest --test-challenge",
+      "manual": true,
+      "buttonText": "🎭 Test Content Generator"
+    },
+    {
+      "id": "mcp-balance-engine-test",
+      "name": "Test Motor de Balance MCP",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "testMCPBalanceEngine",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Prueba el servidor MCP de balance del juego",
+      "command": "uvx catrina-balance-engine@latest --test-balance",
+      "manual": true,
+      "buttonText": "⚖️ Test Balance Engine"
+    },
+    {
+      "id": "mcp-analytics-test",
+      "name": "Test Analytics MCP",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "testMCPAnalytics",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Prueba el servidor MCP de analytics",
+      "command": "uvx catrina-analytics@latest --test-analytics",
+      "manual": true,
+      "buttonText": "📊 Test Analytics"
+    },
+    {
+      "id": "mcp-servers-status",
+      "name": "Estado Servidores MCP",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "checkMCPServersStatus",
+      "priority": "low",
+      "enabled": true,
+      "description": "Verifica el estado de todos los servidores MCP",
+      "command": "echo 'Checking MCP servers status...' && uvx --help",
+      "manual": true,
+      "buttonText": "🔍 Check MCP Status"
+    },
+    {
+      "id": "mcp-config-validate",
+      "name": "Validar Configuración MCP",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "validateMCPConfig",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Valida la configuración MCP en .kiro/settings/mcp.json",
+      "command": "echo 'Validating MCP configuration...' && cat .kiro/settings/mcp.json | jq .",
+      "manual": true,
+      "buttonText": "✅ Validate MCP Config"
+    },
+    {
+      "id": "generate-sample-challenge",
+      "name": "Generar Desafío de Prueba",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "generateSampleChallenge",
+      "priority": "low",
+      "enabled": true,
+      "description": "Genera un desafío de prueba usando el sistema MCP",
+      "command": "echo 'Generating sample challenge with cultural theme...'",
+      "manual": true,
+      "buttonText": "🎯 Generate Challenge"
+    },
+    {
+      "id": "test-gacha-pity",
+      "name": "Probar Sistema Pity",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "testGachaPitySystem",
+      "priority": "low",
+      "enabled": true,
+      "description": "Prueba el sistema de pity del gacha",
+      "command": "echo 'Testing gacha pity system (75 soft, 90 hard)...'",
+      "manual": true,
+      "buttonText": "🎰 Test Pity System"
+    },
+    {
+      "id": "cultural-content-generator",
+      "name": "Generar Contenido Cultural",
+      "trigger": "manual",
+      "condition": "always",
+      "action": "generateCulturalContent",
+      "priority": "low",
+      "enabled": true,
+      "description": "Genera contenido cultural auténtico del Día de Muertos",
+      "command": "echo 'Generating authentic Día de Muertos content...'",
+      "manual": true,
+      "buttonText": "💀 Generate Cultural Content"
+    }
+  ],
+  "mcpSettings": {
+    "testMode": true,
+    "culturalValidation": true,
+    "debugOutput": true,
+    "retryFailedCalls": true,
+    "logMCPCalls": true
+  }
+}

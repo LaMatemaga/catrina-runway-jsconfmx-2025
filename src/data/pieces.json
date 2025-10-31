@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "rostro_basico_001",
+    "nombre": "Maquillaje Tradicional",
+    "slot": "rostro",
+    "rareza": 1,
+    "descripcion": "Diseño clásico de calavera con flores pequeñas",
+    "stats": {
+      "elegancia": 150,
+      "tradicion": 200,
+      "modernidad": 50,
+      "fantasia": 100,
+      "colorido": 120,
+      "oscuridad": 180
+    },
+    "tags": ["tradicional", "basico", "flores"],
+    "imagen": "/assets/pieces/rostro/basico_001.png",
+    "owned": true
+  },
+  {
+    "id": "rostro_frida_001",
+    "nombre": "Homenaje a Frida",
+    "slot": "rostro",
+    "rareza": 4,
+    "set": "Artistas Inmortales",
+    "descripcion": "Maquillaje inspirado en la gran pintora mexicana",
+    "stats": {
+      "elegancia": 380,
+      "tradicion": 400,
+      "modernidad": 300,
+      "fantasia": 350,
+      "colorido": 450,
+      "oscuridad": 200
+    },
+    "tags": ["artista", "frida", "colorido", "icono"],
+    "imagen": "/assets/pieces/rostro/frida_001.png",
+    "owned": false
+  },
+  {
+    "id": "rostro_azteca_001",
+    "nombre": "Guerrera Azteca",
+    "slot": "rostro",
+    "rareza": 3,
+    "set": "Imperio Azteca",
+    "descripcion": "Pintura facial de guerrera con símbolos prehispánicos",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 450,
+      "modernidad": 100,
+      "fantasia": 300,
+      "colorido": 200,
+      "oscuridad": 350
+    },
+    "tags": ["azteca", "guerrera", "prehispanico", "simbolos"],
+    "imagen": "/assets/pieces/rostro/azteca_001.png",
+    "owned": false
+  },
+  {
+    "id": "rostro_neon_001",
+    "nombre": "Calavera Neón",
+    "slot": "rostro",
+    "rareza": 3,
+    "set": "México Cyberpunk",
+    "descripcion": "Maquillaje futurista con luces LED integradas",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 100,
+      "modernidad": 450,
+      "fantasia": 400,
+      "colorido": 500,
+      "oscuridad": 300
+    },
+    "tags": ["neon", "futurista", "led", "cyberpunk"],
+    "imagen": "/assets/pieces/rostro/neon_001.png",
+    "efectoEspecial": "luces_neon",
+    "owned": false
+  },
+  {
+    "id": "rostro_elegante_001",
+    "nombre": "Dama de la Noche",
+    "slot": "rostro",
+    "rareza": 4,
+    "set": "Reina del Mictlán",
+    "descripcion": "Maquillaje sofisticado con detalles dorados y gemas",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 300,
+      "modernidad": 200,
+      "fantasia": 350,
+      "colorido": 180,
+      "oscuridad": 450
+    },
+    "tags": ["elegante", "dorado", "gemas", "nocturno"],
+    "imagen": "/assets/pieces/rostro/elegante_001.png",
+    "owned": false
+  },
+  {
+    "id": "rostro_talavera_001",
+    "nombre": "Calavera de Talavera",
+    "slot": "rostro",
+    "rareza": 3,
+    "set": "Artesanías Poblanas",
+    "descripcion": "Maquillaje inspirado en la cerámica de Talavera poblana",
+    "stats": {
+      "elegancia": 320,
+      "tradicion": 400,
+      "modernidad": 200,
+      "fantasia": 250,
+      "colorido": 450,
+      "oscuridad": 150
+    },
+    "tags": ["talavera", "ceramica", "puebla", "artesanal"],
+    "imagen": "/assets/pieces/rostro/talavera_001.png",
+    "owned": false
+  },
+  {
+    "id": "rostro_olmeca_001",
+    "nombre": "Máscara Olmeca",
+    "slot": "rostro",
+    "rareza": 4,
+    "set": "Civilizaciones Antiguas",
+    "descripcion": "Maquillaje inspirado en las cabezas colosales olmecas",
+    "stats": {
+      "elegancia": 280,
+      "tradicion": 500,
+      "modernidad": 100,
+      "fantasia": 350,
+      "colorido": 200,
+      "oscuridad": 400
+    },
+    "tags": ["olmeca", "ancestral", "colosal", "piedra"],
+    "imagen": "/assets/pieces/rostro/olmeca_001.png",
+    "owned": false
+  },
+  {
+    "id": "rostro_dia_muertos_001",
+    "nombre": "Calavera de Azúcar",
+    "slot": "rostro",
+    "rareza": 2,
+    "set": "Día de Muertos Tradicional",
+    "descripcion": "Maquillaje dulce inspirado en las calaveras de azúcar",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 400,
+      "modernidad": 120,
+      "fantasia": 300,
+      "colorido": 450,
+      "oscuridad": 200
+    },
+    "tags": ["azucar", "dulce", "tradicional", "colorido"],
+    "imagen": "/assets/pieces/rostro/azucar_001.png",
+    "owned": false
+  },
+  {
+    "id": "rostro_lucha_libre_001",
+    "nombre": "Máscara de Luchador",
+    "slot": "rostro",
+    "rareza": 3,
+    "set": "Lucha Libre Mexicana",
+    "descripcion": "Máscara colorida de luchador mexicano con bordados",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 350,
+      "modernidad": 300,
+      "fantasia": 400,
+      "colorido": 500,
+      "oscuridad": 200
+    },
+    "tags": ["lucha", "libre", "mascara", "colorido"],
+    "imagen": "/assets/pieces/rostro/lucha_001.png",
+    "owned": false
+  },
+  {
+    "id": "rostro_virgen_guadalupe_001",
+    "nombre": "Homenaje a la Virgen",
+    "slot": "rostro",
+    "rareza": 5,
+    "set": "Iconos Sagrados",
+    "descripcion": "Maquillaje inspirado en la Virgen de Guadalupe con aureola",
+    "stats": {
+      "elegancia": 450,
+      "tradicion": 500,
+      "modernidad": 150,
+      "fantasia": 400,
+      "colorido": 350,
+      "oscuridad": 100
+    },
+    "tags": ["virgen", "guadalupe", "sagrado", "aureola"],
+    "imagen": "/assets/pieces/rostro/virgen_001.png",
+    "efectoEspecial": "aureola_dorada",
+    "owned": false
+  },
+  {
+    "id": "cabello_basico_001",
+    "nombre": "Cabello Suelto Sencillo",
+    "slot": "cabello",
+    "rareza": 1,
+    "set": "Conjunto Básico",
+    "descripcion": "Peinado natural y sencillo para comenzar",
+    "stats": {
+      "elegancia": 60,
+      "tradicion": 70,
+      "modernidad": 80,
+      "fantasia": 40,
+      "colorido": 50,
+      "oscuridad": 30
+    },
+    "tags": ["basico", "natural", "sencillo", "inicial"],
+    "imagen": "/assets/pieces/cabello/basico_001.png",
+    "owned": true
+  },
+  {
+    "id": "cabello_trenzas_001",
+    "nombre": "Trenzas con Listones",
+    "slot": "cabello",
+    "rareza": 2,
+    "set": "Tehuana Eterna",
+    "descripcion": "Peinado tradicional oaxaqueño con listones coloridos",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 350,
+      "modernidad": 100,
+      "fantasia": 150,
+      "colorido": 300,
+      "oscuridad": 80
+    },
+    "tags": ["tradicional", "oaxaca", "colorido", "listones"],
+    "imagen": "/assets/pieces/cabello/trenzas_001.png",
+    "owned": true
+  },
+  {
+    "id": "cabello_corona_001",
+    "nombre": "Corona de Mariposas",
+    "slot": "cabello",
+    "rareza": 5,
+    "set": "Monarca Celestial",
+    "descripcion": "Cabello suelto adornado con mariposas monarca animadas",
+    "stats": {
+      "elegancia": 350,
+      "tradicion": 200,
+      "modernidad": 300,
+      "fantasia": 500,
+      "colorido": 450,
+      "oscuridad": 100
+    },
+    "tags": ["mariposas", "animado", "celestial", "magico"],
+    "imagen": "/assets/pieces/cabello/corona_001.png",
+    "efectoEspecial": "mariposas_volando",
+    "owned": false
+  },
+  {
+    "id": "cabello_chongo_001",
+    "nombre": "Chongo de Abuela",
+    "slot": "cabello",
+    "rareza": 1,
+    "descripcion": "Peinado tradicional recogido con horquillas",
+    "stats": {
+      "elegancia": 180,
+      "tradicion": 350,
+      "modernidad": 80,
+      "fantasia": 120,
+      "colorido": 100,
+      "oscuridad": 150
+    },
+    "tags": ["tradicional", "abuela", "sencillo", "recogido"],
+    "imagen": "/assets/pieces/cabello/chongo_001.png",
+    "owned": true
+  },
+  {
+    "id": "cabello_mariachi_001",
+    "nombre": "Trenzas de Mariachi",
+    "slot": "cabello",
+    "rareza": 2,
+    "set": "Serenata Eterna",
+    "descripcion": "Trenzas decoradas con listones dorados y plateados",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 400,
+      "modernidad": 150,
+      "fantasia": 200,
+      "colorido": 300,
+      "oscuridad": 120
+    },
+    "tags": ["mariachi", "trenzas", "dorado", "musica"],
+    "imagen": "/assets/pieces/cabello/mariachi_001.png",
+    "owned": false
+  },
+  {
+    "id": "cabello_punk_001",
+    "nombre": "Mohawk Rebelde",
+    "slot": "cabello",
+    "rareza": 3,
+    "set": "México Cyberpunk",
+    "descripcion": "Peinado punk con colores neón y picos metálicos",
+    "stats": {
+      "elegancia": 150,
+      "tradicion": 50,
+      "modernidad": 500,
+      "fantasia": 300,
+      "colorido": 400,
+      "oscuridad": 400
+    },
+    "tags": ["punk", "rebelde", "neon", "metalico"],
+    "imagen": "/assets/pieces/cabello/punk_001.png",
+    "owned": false
+  },
+  {
+    "id": "cabello_quetzal_001",
+    "nombre": "Plumas de Quetzal",
+    "slot": "cabello",
+    "rareza": 5,
+    "set": "Dioses Prehispánicos",
+    "descripcion": "Tocado sagrado con plumas de quetzal iridiscentes",
+    "stats": {
+      "elegancia": 450,
+      "tradicion": 500,
+      "modernidad": 200,
+      "fantasia": 500,
+      "colorido": 400,
+      "oscuridad": 250
+    },
+    "tags": ["quetzal", "sagrado", "plumas", "iridiscente"],
+    "imagen": "/assets/pieces/cabello/quetzal_001.png",
+    "efectoEspecial": "plumas_brillantes",
+    "owned": false
+  },
+  {
+    "id": "cabello_ranchera_001",
+    "nombre": "Trenzas de Ranchera",
+    "slot": "cabello",
+    "rareza": 2,
+    "set": "México Rural",
+    "descripcion": "Trenzas sencillas con listones de colores patrios",
+    "stats": {
+      "elegancia": 180,
+      "tradicion": 400,
+      "modernidad": 150,
+      "fantasia": 120,
+      "colorido": 350,
+      "oscuridad": 100
+    },
+    "tags": ["ranchera", "trenzas", "patrios", "rural"],
+    "imagen": "/assets/pieces/cabello/ranchera_001.png",
+    "owned": false
+  },
+  {
+    "id": "cabello_maya_001",
+    "nombre": "Tocado Maya",
+    "slot": "cabello",
+    "rareza": 4,
+    "set": "Civilizaciones Antiguas",
+    "descripcion": "Elaborado tocado con jade y plumas de colores",
+    "stats": {
+      "elegancia": 380,
+      "tradicion": 480,
+      "modernidad": 120,
+      "fantasia": 400,
+      "colorido": 350,
+      "oscuridad": 250
+    },
+    "tags": ["maya", "jade", "tocado", "ceremonial"],
+    "imagen": "/assets/pieces/cabello/maya_001.png",
+    "owned": false
+  },
+  {
+    "id": "cabello_catrina_clasica_001",
+    "nombre": "Peinado de Catrina Clásica",
+    "slot": "cabello",
+    "rareza": 3,
+    "set": "Día de Muertos Tradicional",
+    "descripcion": "Peinado elegante recogido con flores de cempasúchil",
+    "stats": {
+      "elegancia": 350,
+      "tradicion": 450,
+      "modernidad": 150,
+      "fantasia": 300,
+      "colorido": 400,
+      "oscuridad": 250
+    },
+    "tags": ["catrina", "clasica", "cempasuchil", "elegante"],
+    "imagen": "/assets/pieces/cabello/catrina_001.png",
+    "owned": false
+  },
+  {
+    "id": "cabello_danzante_001",
+    "nombre": "Cabello de Danzante Azteca",
+    "slot": "cabello",
+    "rareza": 3,
+    "set": "Danzas Prehispánicas",
+    "descripcion": "Cabello largo con plumas y cascabeles para danza",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 450,
+      "modernidad": 100,
+      "fantasia": 400,
+      "colorido": 380,
+      "oscuridad": 200
+    },
+    "tags": ["danzante", "azteca", "cascabeles", "ritual"],
+    "imagen": "/assets/pieces/cabello/danzante_001.png",
+    "efectoEspecial": "sonido_cascabeles",
+    "owned": false
+  },
+  {
+    "id": "vestido_basico_001",
+    "nombre": "Vestido Sencillo",
+    "slot": "vestido",
+    "rareza": 1,
+    "set": "Conjunto Básico",
+    "descripcion": "Vestido simple y cómodo para comenzar",
+    "stats": {
+      "elegancia": 80,
+      "tradicion": 90,
+      "modernidad": 100,
+      "fantasia": 50,
+      "colorido": 60,
+      "oscuridad": 40
+    },
+    "tags": ["basico", "sencillo", "comodo", "inicial"],
+    "imagen": "/assets/pieces/vestidos/basico_001.png",
+    "owned": true
+  },
+  {
+    "id": "vestido_huipil_001",
+    "nombre": "Huipil de Gala Bordado",
+    "slot": "vestido",
+    "rareza": 4,
+    "set": "Tehuana Eterna",
+    "descripcion": "Vestido tradicional oaxaqueño con bordados florales a mano",
+    "stats": {
+      "elegancia": 380,
+      "tradicion": 450,
+      "modernidad": 120,
+      "fantasia": 180,
+      "colorido": 400,
+      "oscuridad": 50
+    },
+    "tags": ["formal", "oaxaca", "flores", "tradicional", "bordado"],
+    "imagen": "/assets/pieces/vestidos/huipil_001.png",
+    "owned": false
+  },
+  {
+    "id": "vestido_reina_001",
+    "nombre": "Vestido de la Reina Oscura",
+    "slot": "vestido",
+    "rareza": 5,
+    "set": "Reina del Mictlán",
+    "descripcion": "Vestido negro con detalles plateados y calaveras bordadas",
+    "stats": {
+      "elegancia": 500,
+      "tradicion": 300,
+      "modernidad": 250,
+      "fantasia": 400,
+      "colorido": 150,
+      "oscuridad": 500
+    },
+    "tags": ["elegante", "negro", "calaveras", "real", "gotico"],
+    "imagen": "/assets/pieces/vestidos/reina_001.png",
+    "efectoEspecial": "aura_oscura",
+    "owned": false
+  },
+  {
+    "id": "vestido_china_poblana_001",
+    "nombre": "Traje de China Poblana",
+    "slot": "vestido",
+    "rareza": 3,
+    "set": "Tradiciones Poblanas",
+    "descripcion": "Falda bordada con lentejuelas y blusa blanca tradicional",
+    "stats": {
+      "elegancia": 300,
+      "tradicion": 450,
+      "modernidad": 150,
+      "fantasia": 200,
+      "colorido": 400,
+      "oscuridad": 100
+    },
+    "tags": ["poblana", "lentejuelas", "bordado", "folklorico"],
+    "imagen": "/assets/pieces/vestidos/china_poblana_001.png",
+    "owned": false
+  },
+  {
+    "id": "vestido_adelita_001",
+    "nombre": "Vestido de Adelita",
+    "slot": "vestido",
+    "rareza": 2,
+    "set": "Revolución Mexicana",
+    "descripcion": "Vestido de soldadera con cananas y detalles militares",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 400,
+      "modernidad": 200,
+      "fantasia": 150,
+      "colorido": 250,
+      "oscuridad": 300
+    },
+    "tags": ["adelita", "revolucion", "militar", "valiente"],
+    "imagen": "/assets/pieces/vestidos/adelita_001.png",
+    "owned": true
+  },
+  {
+    "id": "vestido_quinceañera_001",
+    "nombre": "Vestido de Quinceañera Real",
+    "slot": "vestido",
+    "rareza": 4,
+    "set": "Celebraciones Sagradas",
+    "descripcion": "Vestido de gala con bordados dorados y perlas",
+    "stats": {
+      "elegancia": 450,
+      "tradicion": 350,
+      "modernidad": 200,
+      "fantasia": 300,
+      "colorido": 350,
+      "oscuridad": 100
+    },
+    "tags": ["quinceañera", "gala", "dorado", "perlas"],
+    "imagen": "/assets/pieces/vestidos/quinceañera_001.png",
+    "owned": false
+  },
+  {
+    "id": "vestido_hologram_001",
+    "nombre": "Vestido Holográfico",
+    "slot": "vestido",
+    "rareza": 5,
+    "set": "México Cyberpunk",
+    "descripcion": "Vestido futurista con proyecciones holográficas de aztecas",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 200,
+      "modernidad": 500,
+      "fantasia": 500,
+      "colorido": 450,
+      "oscuridad": 350
+    },
+    "tags": ["holografico", "futurista", "azteca", "proyeccion"],
+    "imagen": "/assets/pieces/vestidos/hologram_001.png",
+    "efectoEspecial": "hologramas_aztecas",
+    "owned": false
+  },
+  {
+    "id": "vestido_rebozo_001",
+    "nombre": "Vestido con Rebozo de Saltillo",
+    "slot": "vestido",
+    "rareza": 3,
+    "set": "Textiles Sagrados",
+    "descripcion": "Vestido sencillo con rebozo tradicional de Saltillo",
+    "stats": {
+      "elegancia": 280,
+      "tradicion": 450,
+      "modernidad": 120,
+      "fantasia": 180,
+      "colorido": 300,
+      "oscuridad": 200
+    },
+    "tags": ["rebozo", "saltillo", "textil", "tradicional"],
+    "imagen": "/assets/pieces/vestidos/rebozo_001.png",
+    "owned": true
+  },
+  {
+    "id": "vestido_jarabe_tapatio_001",
+    "nombre": "Vestido de Jarabe Tapatío",
+    "slot": "vestido",
+    "rareza": 4,
+    "set": "Danzas Folklóricas",
+    "descripcion": "Vestido tradicional de Jalisco con listones multicolores",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 480,
+      "modernidad": 150,
+      "fantasia": 300,
+      "colorido": 500,
+      "oscuridad": 100
+    },
+    "tags": ["jarabe", "tapatio", "jalisco", "folklorico"],
+    "imagen": "/assets/pieces/vestidos/jarabe_001.png",
+    "owned": false
+  },
+  {
+    "id": "vestido_veracruzana_001",
+    "nombre": "Traje de Veracruzana",
+    "slot": "vestido",
+    "rareza": 3,
+    "set": "Danzas Folklóricas",
+    "descripcion": "Vestido blanco con delantal bordado de Veracruz",
+    "stats": {
+      "elegancia": 320,
+      "tradicion": 420,
+      "modernidad": 180,
+      "fantasia": 200,
+      "colorido": 350,
+      "oscuridad": 80
+    },
+    "tags": ["veracruz", "blanco", "bordado", "delantal"],
+    "imagen": "/assets/pieces/vestidos/veracruz_001.png",
+    "owned": false
+  },
+  {
+    "id": "vestido_tehuana_gala_001",
+    "nombre": "Traje de Tehuana de Gala",
+    "slot": "vestido",
+    "rareza": 5,
+    "set": "Tehuana Eterna",
+    "descripcion": "Traje ceremonial con huipil bordado en oro y holanes",
+    "stats": {
+      "elegancia": 500,
+      "tradicion": 500,
+      "modernidad": 200,
+      "fantasia": 350,
+      "colorido": 450,
+      "oscuridad": 150
+    },
+    "tags": ["tehuana", "gala", "oro", "ceremonial"],
+    "imagen": "/assets/pieces/vestidos/tehuana_gala_001.png",
+    "efectoEspecial": "bordados_dorados",
+    "owned": false
+  },
+  {
+    "id": "vestido_charra_001",
+    "nombre": "Traje de Charra",
+    "slot": "vestido",
+    "rareza": 4,
+    "set": "Serenata Eterna",
+    "descripcion": "Elegante traje de charra con botonadura de plata",
+    "stats": {
+      "elegancia": 450,
+      "tradicion": 400,
+      "modernidad": 200,
+      "fantasia": 250,
+      "colorido": 300,
+      "oscuridad": 200
+    },
+    "tags": ["charra", "plata", "elegante", "botonadura"],
+    "imagen": "/assets/pieces/vestidos/charra_001.png",
+    "owned": false
+  },
+  {
+    "id": "vestido_maya_001",
+    "nombre": "Huipil Maya Ceremonial",
+    "slot": "vestido",
+    "rareza": 4,
+    "set": "Civilizaciones Antiguas",
+    "descripcion": "Huipil maya con bordados geométricos sagrados",
+    "stats": {
+      "elegancia": 350,
+      "tradicion": 500,
+      "modernidad": 100,
+      "fantasia": 400,
+      "colorido": 400,
+      "oscuridad": 250
+    },
+    "tags": ["maya", "huipil", "geometrico", "sagrado"],
+    "imagen": "/assets/pieces/vestidos/maya_001.png",
+    "owned": false
+  },
+  {
+    "id": "calzado_basico_001",
+    "nombre": "Zapatos Sencillos",
+    "slot": "calzado",
+    "rareza": 1,
+    "set": "Conjunto Básico",
+    "descripcion": "Zapatos cómodos y sencillos para comenzar",
+    "stats": {
+      "elegancia": 70,
+      "tradicion": 80,
+      "modernidad": 90,
+      "fantasia": 40,
+      "colorido": 50,
+      "oscuridad": 30
+    },
+    "tags": ["basico", "comodo", "sencillo", "inicial"],
+    "imagen": "/assets/pieces/calzado/basico_001.png",
+    "owned": true
+  },
+  {
+    "id": "calzado_botines_001",
+    "nombre": "Botines de Terciopelo",
+    "slot": "calzado",
+    "rareza": 3,
+    "descripcion": "Botines elegantes con bordados florales",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 200,
+      "modernidad": 180,
+      "fantasia": 120,
+      "colorido": 200,
+      "oscuridad": 150
+    },
+    "tags": ["elegante", "terciopelo", "flores", "comodo"],
+    "imagen": "/assets/pieces/calzado/botines_001.png",
+    "owned": true
+  },
+  {
+    "id": "calzado_huaraches_001",
+    "nombre": "Huaraches Artesanales",
+    "slot": "calzado",
+    "rareza": 2,
+    "set": "México Rural",
+    "descripcion": "Sandalias tradicionales de cuero tejido a mano",
+    "stats": {
+      "elegancia": 150,
+      "tradicion": 450,
+      "modernidad": 100,
+      "fantasia": 120,
+      "colorido": 200,
+      "oscuridad": 100
+    },
+    "tags": ["huaraches", "artesanal", "cuero", "tradicional"],
+    "imagen": "/assets/pieces/calzado/huaraches_001.png",
+    "owned": false
+  },
+  {
+    "id": "calzado_botas_charras_001",
+    "nombre": "Botas Charras de Gala",
+    "slot": "calzado",
+    "rareza": 4,
+    "set": "Serenata Eterna",
+    "descripcion": "Botas de cuero con incrustaciones de plata y oro",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 450,
+      "modernidad": 200,
+      "fantasia": 250,
+      "colorido": 300,
+      "oscuridad": 200
+    },
+    "tags": ["charras", "cuero", "plata", "oro"],
+    "imagen": "/assets/pieces/calzado/botas_charras_001.png",
+    "owned": false
+  },
+  {
+    "id": "calzado_zapatillas_ballet_001",
+    "nombre": "Zapatillas de Ballet Folklórico",
+    "slot": "calzado",
+    "rareza": 3,
+    "set": "Danzas Folklóricas",
+    "descripcion": "Zapatillas rojas con listones para danza folklórica",
+    "stats": {
+      "elegancia": 300,
+      "tradicion": 350,
+      "modernidad": 150,
+      "fantasia": 200,
+      "colorido": 400,
+      "oscuridad": 80
+    },
+    "tags": ["ballet", "folklorico", "danza", "listones"],
+    "imagen": "/assets/pieces/calzado/ballet_001.png",
+    "owned": false
+  },
+  {
+    "id": "calzado_cactli_001",
+    "nombre": "Cactli Ceremoniales",
+    "slot": "calzado",
+    "rareza": 5,
+    "set": "Civilizaciones Antiguas",
+    "descripcion": "Sandalias sagradas con plumas y jade de los antiguos aztecas",
+    "stats": {
+      "elegancia": 350,
+      "tradicion": 500,
+      "modernidad": 100,
+      "fantasia": 450,
+      "colorido": 300,
+      "oscuridad": 250
+    },
+    "tags": ["cactli", "ceremonial", "jade", "plumas"],
+    "imagen": "/assets/pieces/calzado/cactli_001.png",
+    "efectoEspecial": "aura_jade",
+    "owned": false
+  },
+  {
+    "id": "calzado_zapatos_charol_001",
+    "nombre": "Zapatos de Charol Negro",
+    "slot": "calzado",
+    "rareza": 3,
+    "set": "Elegancia Nocturna",
+    "descripcion": "Zapatos elegantes de charol para ocasiones especiales",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 250,
+      "modernidad": 350,
+      "fantasia": 150,
+      "colorido": 100,
+      "oscuridad": 400
+    },
+    "tags": ["charol", "elegante", "negro", "formal"],
+    "imagen": "/assets/pieces/calzado/charol_001.png",
+    "owned": false
+  },
+  {
+    "id": "joyeria_basico_001",
+    "nombre": "Collar Simple",
+    "slot": "joyeria",
+    "rareza": 1,
+    "set": "Conjunto Básico",
+    "descripcion": "Collar sencillo y discreto para comenzar",
+    "stats": {
+      "elegancia": 60,
+      "tradicion": 50,
+      "modernidad": 70,
+      "fantasia": 30,
+      "colorido": 40,
+      "oscuridad": 20
+    },
+    "tags": ["basico", "sencillo", "discreto", "inicial"],
+    "imagen": "/assets/pieces/joyeria/basico_001.png",
+    "owned": true
+  },
+  {
+    "id": "joyeria_collar_perlas_001",
+    "nombre": "Collar de Perlas Ancestrales",
+    "slot": "joyeria",
+    "rareza": 3,
+    "descripcion": "Collar de perlas con dije de calavera de plata",
+    "stats": {
+      "elegancia": 300,
+      "tradicion": 250,
+      "modernidad": 150,
+      "fantasia": 200,
+      "colorido": 100,
+      "oscuridad": 200
+    },
+    "tags": ["perlas", "plata", "ancestral", "elegante"],
+    "imagen": "/assets/pieces/joyeria/collar_perlas_001.png",
+    "owned": true
+  },
+  {
+    "id": "joyeria_aretes_filigrana_001",
+    "nombre": "Aretes de Filigrana Oaxaqueña",
+    "slot": "joyeria",
+    "rareza": 3,
+    "set": "Artesanías Poblanas",
+    "descripcion": "Aretes de plata con técnica de filigrana tradicional",
+    "stats": {
+      "elegancia": 280,
+      "tradicion": 400,
+      "modernidad": 120,
+      "fantasia": 180,
+      "colorido": 200,
+      "oscuridad": 150
+    },
+    "tags": ["filigrana", "oaxaca", "plata", "artesanal"],
+    "imagen": "/assets/pieces/joyeria/filigrana_001.png",
+    "owned": false
+  },
+  {
+    "id": "joyeria_collar_jade_001",
+    "nombre": "Collar de Jade Imperial",
+    "slot": "joyeria",
+    "rareza": 5,
+    "set": "Civilizaciones Antiguas",
+    "descripcion": "Collar ceremonial con jade sagrado y obsidiana",
+    "stats": {
+      "elegancia": 450,
+      "tradicion": 500,
+      "modernidad": 150,
+      "fantasia": 400,
+      "colorido": 300,
+      "oscuridad": 350
+    },
+    "tags": ["jade", "imperial", "obsidiana", "ceremonial"],
+    "imagen": "/assets/pieces/joyeria/jade_001.png",
+    "efectoEspecial": "brillo_jade",
+    "owned": false
+  },
+  {
+    "id": "joyeria_rosario_001",
+    "nombre": "Rosario de Plata Colonial",
+    "slot": "joyeria",
+    "rareza": 4,
+    "set": "Época Colonial",
+    "descripcion": "Rosario de plata con cruces barrocas labradas",
+    "stats": {
+      "elegancia": 350,
+      "tradicion": 480,
+      "modernidad": 100,
+      "fantasia": 200,
+      "colorido": 150,
+      "oscuridad": 300
+    },
+    "tags": ["rosario", "colonial", "barroco", "religioso"],
+    "imagen": "/assets/pieces/joyeria/rosario_001.png",
+    "owned": false
+  },
+  {
+    "id": "joyeria_pulseras_coral_001",
+    "nombre": "Pulseras de Coral Rojo",
+    "slot": "joyeria",
+    "rareza": 2,
+    "set": "Tesoros del Golfo",
+    "descripcion": "Pulseras tradicionales de coral del Golfo de México",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 350,
+      "modernidad": 120,
+      "fantasia": 180,
+      "colorido": 400,
+      "oscuridad": 100
+    },
+    "tags": ["coral", "rojo", "golfo", "marino"],
+    "imagen": "/assets/pieces/joyeria/coral_001.png",
+    "owned": false
+  },
+  {
+    "id": "joyeria_collar_turquesa_001",
+    "nombre": "Collar de Turquesa Navajo",
+    "slot": "joyeria",
+    "rareza": 4,
+    "set": "Culturas del Norte",
+    "descripcion": "Collar de turquesa con influencia de los pueblos del norte",
+    "stats": {
+      "elegancia": 320,
+      "tradicion": 450,
+      "modernidad": 200,
+      "fantasia": 300,
+      "colorido": 350,
+      "oscuridad": 150
+    },
+    "tags": ["turquesa", "navajo", "norte", "tribal"],
+    "imagen": "/assets/pieces/joyeria/turquesa_001.png",
+    "owned": false
+  },
+  {
+    "id": "sombrero_catrina_001",
+    "nombre": "Sombrero de la Gran Catrina",
+    "slot": "sombrero",
+    "rareza": 4,
+    "descripcion": "Sombrero elegante con plumas y flores de cempasúchil",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 350,
+      "modernidad": 200,
+      "fantasia": 300,
+      "colorido": 350,
+      "oscuridad": 250
+    },
+    "tags": ["elegante", "plumas", "cempasuchil", "clasico"],
+    "imagen": "/assets/pieces/sombreros/catrina_001.png",
+    "owned": false
+  },
+  {
+    "id": "sombrero_charro_001",
+    "nombre": "Sombrero Charro de Gala",
+    "slot": "sombrero",
+    "rareza": 4,
+    "set": "Serenata Eterna",
+    "descripcion": "Sombrero de charro con bordados de hilo de oro",
+    "stats": {
+      "elegancia": 380,
+      "tradicion": 450,
+      "modernidad": 150,
+      "fantasia": 200,
+      "colorido": 300,
+      "oscuridad": 200
+    },
+    "tags": ["charro", "bordado", "oro", "gala"],
+    "imagen": "/assets/pieces/sombreros/charro_001.png",
+    "owned": false
+  },
+  {
+    "id": "sombrero_penacho_001",
+    "nombre": "Penacho de Moctezuma",
+    "slot": "sombrero",
+    "rareza": 5,
+    "set": "Civilizaciones Antiguas",
+    "descripcion": "Réplica del legendario penacho con plumas de quetzal",
+    "stats": {
+      "elegancia": 500,
+      "tradicion": 500,
+      "modernidad": 100,
+      "fantasia": 500,
+      "colorido": 450,
+      "oscuridad": 300
+    },
+    "tags": ["penacho", "moctezuma", "quetzal", "imperial"],
+    "imagen": "/assets/pieces/sombreros/penacho_001.png",
+    "efectoEspecial": "plumas_sagradas",
+    "owned": false
+  },
+  {
+    "id": "sombrero_sombrero_001",
+    "nombre": "Sombrero de Palma Tradicional",
+    "slot": "sombrero",
+    "rareza": 1,
+    "set": "México Rural",
+    "descripcion": "Sombrero campesino tejido a mano con palma",
+    "stats": {
+      "elegancia": 100,
+      "tradicion": 400,
+      "modernidad": 80,
+      "fantasia": 120,
+      "colorido": 150,
+      "oscuridad": 100
+    },
+    "tags": ["palma", "campesino", "tejido", "sencillo"],
+    "imagen": "/assets/pieces/sombreros/palma_001.png",
+    "owned": true
+  },
+  {
+    "id": "sombrero_adelita_001",
+    "nombre": "Sombrero de Adelita",
+    "slot": "sombrero",
+    "rareza": 3,
+    "set": "Revolución Mexicana",
+    "descripcion": "Sombrero militar con insignias revolucionarias",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 400,
+      "modernidad": 200,
+      "fantasia": 150,
+      "colorido": 200,
+      "oscuridad": 300
+    },
+    "tags": ["adelita", "militar", "revolucion", "insignias"],
+    "imagen": "/assets/pieces/sombreros/adelita_001.png",
+    "owned": false
+  },
+  {
+    "id": "sombrero_mariachi_001",
+    "nombre": "Sombrero de Mariachi",
+    "slot": "sombrero",
+    "rareza": 3,
+    "set": "Serenata Eterna",
+    "descripcion": "Sombrero tradicional de mariachi con bordados plateados",
+    "stats": {
+      "elegancia": 300,
+      "tradicion": 450,
+      "modernidad": 180,
+      "fantasia": 200,
+      "colorido": 350,
+      "oscuridad": 150
+    },
+    "tags": ["mariachi", "plateado", "musica", "tradicional"],
+    "imagen": "/assets/pieces/sombreros/mariachi_001.png",
+    "owned": false
+  },
+  {
+    "id": "flores_cempasuchil_001",
+    "nombre": "Corona de Cempasúchil",
+    "slot": "flores",
+    "rareza": 2,
+    "descripcion": "Corona tradicional de flores de muerto",
+    "stats": {
+      "elegancia": 180,
+      "tradicion": 400,
+      "modernidad": 80,
+      "fantasia": 250,
+      "colorido": 450,
+      "oscuridad": 100
+    },
+    "tags": ["tradicional", "cempasuchil", "corona", "dia_muertos"],
+    "imagen": "/assets/pieces/flores/cempasuchil_001.png",
+    "owned": true
+  },
+  {
+    "id": "flores_rosas_rojas_001",
+    "nombre": "Rosas Rojas Pasionales",
+    "slot": "flores",
+    "rareza": 3,
+    "set": "Serenata Eterna",
+    "descripcion": "Rosas rojas con espinas doradas para el cabello",
+    "stats": {
+      "elegancia": 350,
+      "tradicion": 250,
+      "modernidad": 200,
+      "fantasia": 300,
+      "colorido": 400,
+      "oscuridad": 250
+    },
+    "tags": ["rosas", "rojas", "pasion", "dorado"],
+    "imagen": "/assets/pieces/flores/rosas_rojas_001.png",
+    "owned": false
+  },
+  {
+    "id": "flores_bugambilias_001",
+    "nombre": "Bugambilias Mexicanas",
+    "slot": "flores",
+    "rareza": 2,
+    "set": "Tesoros del Golfo",
+    "descripcion": "Flores tropicales en tonos magenta y morado",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 350,
+      "modernidad": 150,
+      "fantasia": 200,
+      "colorido": 500,
+      "oscuridad": 80
+    },
+    "tags": ["bugambilias", "tropical", "magenta", "mexicanas"],
+    "imagen": "/assets/pieces/flores/bugambilias_001.png",
+    "owned": false
+  },
+  {
+    "id": "flores_noche_buena_001",
+    "nombre": "Nochebuenas Navideñas",
+    "slot": "flores",
+    "rareza": 3,
+    "set": "Celebraciones Sagradas",
+    "descripcion": "Flores rojas y doradas de la temporada navideña",
+    "stats": {
+      "elegancia": 300,
+      "tradicion": 400,
+      "modernidad": 150,
+      "fantasia": 250,
+      "colorido": 450,
+      "oscuridad": 100
+    },
+    "tags": ["nochebuena", "navidad", "rojo", "dorado"],
+    "imagen": "/assets/pieces/flores/nochebuena_001.png",
+    "owned": false
+  },
+  {
+    "id": "flores_jazmines_001",
+    "nombre": "Jazmines del Desierto",
+    "slot": "flores",
+    "rareza": 1,
+    "set": "México Rural",
+    "descripcion": "Flores blancas y delicadas del norte de México",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 300,
+      "modernidad": 100,
+      "fantasia": 150,
+      "colorido": 200,
+      "oscuridad": 80
+    },
+    "tags": ["jazmines", "blanco", "desierto", "delicado"],
+    "imagen": "/assets/pieces/flores/jazmines_001.png",
+    "owned": true
+  },
+  {
+    "id": "flores_orquideas_001",
+    "nombre": "Orquídeas de Chiapas",
+    "slot": "flores",
+    "rareza": 4,
+    "set": "Selva Mágica",
+    "descripcion": "Orquídeas exóticas de la selva chiapaneca",
+    "stats": {
+      "elegancia": 450,
+      "tradicion": 300,
+      "modernidad": 250,
+      "fantasia": 400,
+      "colorido": 450,
+      "oscuridad": 150
+    },
+    "tags": ["orquideas", "chiapas", "selva", "exoticas"],
+    "imagen": "/assets/pieces/flores/orquideas_001.png",
+    "owned": false
+  },
+  {
+    "id": "mascota_xolo_001",
+    "nombre": "Xoloitzcuintle Guardián",
+    "slot": "mascota",
+    "rareza": 3,
+    "descripcion": "Perro sagrado que guía las almas",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 450,
+      "modernidad": 100,
+      "fantasia": 350,
+      "colorido": 150,
+      "oscuridad": 300
+    },
+    "tags": ["sagrado", "guardian", "tradicional", "xolo"],
+    "imagen": "/assets/pieces/mascotas/xolo_001.png",
+    "owned": false
+  },
+  {
+    "id": "mascota_alebrije_001",
+    "nombre": "Alebrije Dragón",
+    "slot": "mascota",
+    "rareza": 5,
+    "set": "Artistas Inmortales",
+    "descripcion": "Criatura fantástica de colores vibrantes estilo Pedro Linares",
+    "stats": {
+      "elegancia": 300,
+      "tradicion": 400,
+      "modernidad": 200,
+      "fantasia": 500,
+      "colorido": 500,
+      "oscuridad": 200
+    },
+    "tags": ["alebrije", "dragon", "fantasia", "colorido"],
+    "imagen": "/assets/pieces/mascotas/alebrije_001.png",
+    "efectoEspecial": "aura_colorida",
+    "owned": false
+  },
+  {
+    "id": "mascota_quetzal_001",
+    "nombre": "Quetzal Sagrado",
+    "slot": "mascota",
+    "rareza": 4,
+    "set": "Dioses Prehispánicos",
+    "descripcion": "Ave sagrada con plumas iridiscentes que vuela alrededor",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 500,
+      "modernidad": 150,
+      "fantasia": 450,
+      "colorido": 400,
+      "oscuridad": 200
+    },
+    "tags": ["quetzal", "sagrado", "plumas", "volador"],
+    "imagen": "/assets/pieces/mascotas/quetzal_001.png",
+    "efectoEspecial": "vuelo_circular",
+    "owned": false
+  },
+  {
+    "id": "mascota_chihuahua_001",
+    "nombre": "Chihuahua Mariachi",
+    "slot": "mascota",
+    "rareza": 2,
+    "set": "Serenata Eterna",
+    "descripcion": "Pequeño perro con sombrero charro y guitarra miniatura",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 350,
+      "modernidad": 200,
+      "fantasia": 300,
+      "colorido": 300,
+      "oscuridad": 100
+    },
+    "tags": ["chihuahua", "mariachi", "musica", "sombrero"],
+    "imagen": "/assets/pieces/mascotas/chihuahua_001.png",
+    "owned": true
+  },
+  {
+    "id": "mascota_ajolote_001",
+    "nombre": "Ajolote de Xochimilco",
+    "slot": "mascota",
+    "rareza": 3,
+    "set": "Tesoros del Valle",
+    "descripcion": "Ajolote rosado flotante con burbujas mágicas",
+    "stats": {
+      "elegancia": 200,
+      "tradicion": 400,
+      "modernidad": 250,
+      "fantasia": 450,
+      "colorido": 350,
+      "oscuridad": 150
+    },
+    "tags": ["ajolote", "xochimilco", "acuatico", "burbujas"],
+    "imagen": "/assets/pieces/mascotas/ajolote_001.png",
+    "efectoEspecial": "burbujas_magicas",
+    "owned": false
+  },
+  {
+    "id": "mascota_mariposa_monarca_001",
+    "nombre": "Enjambre de Monarcas",
+    "slot": "mascota",
+    "rareza": 4,
+    "set": "Monarca Celestial",
+    "descripcion": "Grupo de mariposas monarca que danzan alrededor",
+    "stats": {
+      "elegancia": 350,
+      "tradicion": 300,
+      "modernidad": 200,
+      "fantasia": 500,
+      "colorido": 450,
+      "oscuridad": 100
+    },
+    "tags": ["mariposa", "monarca", "enjambre", "danza"],
+    "imagen": "/assets/pieces/mascotas/monarca_001.png",
+    "efectoEspecial": "danza_mariposas",
+    "owned": false
+  },
+  {
+    "id": "mascota_colibri_001",
+    "nombre": "Colibrí Esmeralda",
+    "slot": "mascota",
+    "rareza": 2,
+    "set": "Selva Mágica",
+    "descripcion": "Pequeño colibrí con plumas verdes brillantes",
+    "stats": {
+      "elegancia": 300,
+      "tradicion": 250,
+      "modernidad": 200,
+      "fantasia": 350,
+      "colorido": 400,
+      "oscuridad": 80
+    },
+    "tags": ["colibri", "esmeralda", "pequeño", "brillante"],
+    "imagen": "/assets/pieces/mascotas/colibri_001.png",
+    "owned": true
+  },
+  {
+    "id": "mascota_iguana_001",
+    "nombre": "Iguana de Yucatán",
+    "slot": "mascota",
+    "rareza": 1,
+    "set": "México Rural",
+    "descripcion": "Iguana verde que descansa en el hombro",
+    "stats": {
+      "elegancia": 150,
+      "tradicion": 300,
+      "modernidad": 100,
+      "fantasia": 200,
+      "colorido": 250,
+      "oscuridad": 200
+    },
+    "tags": ["iguana", "yucatan", "verde", "reptil"],
+    "imagen": "/assets/pieces/mascotas/iguana_001.png",
+    "owned": true
+  },
+  {
+    "id": "mascota_tecolote_001",
+    "nombre": "Tecolote Sabio",
+    "slot": "mascota",
+    "rareza": 3,
+    "set": "Sabiduría Ancestral",
+    "descripcion": "Búho mexicano con ojos dorados que brillan en la oscuridad",
+    "stats": {
+      "elegancia": 250,
+      "tradicion": 400,
+      "modernidad": 150,
+      "fantasia": 350,
+      "colorido": 200,
+      "oscuridad": 450
+    },
+    "tags": ["tecolote", "buho", "sabio", "nocturno"],
+    "imagen": "/assets/pieces/mascotas/tecolote_001.png",
+    "efectoEspecial": "ojos_brillantes",
+    "owned": false
+  },
+  {
+    "id": "mascota_ocelote_001",
+    "nombre": "Ocelote Místico",
+    "slot": "mascota",
+    "rareza": 4,
+    "set": "Selva Mágica",
+    "descripcion": "Felino sagrado de la selva con manchas doradas",
+    "stats": {
+      "elegancia": 400,
+      "tradicion": 450,
+      "modernidad": 150,
+      "fantasia": 400,
+      "colorido": 350,
+      "oscuridad": 350
+    },
+    "tags": ["ocelote", "felino", "sagrado", "dorado"],
+    "imagen": "/assets/pieces/mascotas/ocelote_001.png",
+    "owned": false
+  }
+]

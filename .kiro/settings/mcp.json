@@ -1,0 +1,51 @@
+{
+  "mcpServers": {
+    "catrina-content-generator": {
+      "command": "uvx",
+      "args": ["mcp-content-generator@latest"],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "CONTENT_THEME": "dia-de-muertos",
+        "LANGUAGE": "es"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "generate_challenge",
+        "generate_opponent",
+        "generate_narrative_feedback",
+        "balance_difficulty"
+      ]
+    },
+    "catrina-balance-engine": {
+      "command": "uvx", 
+      "args": ["mcp-game-balance@latest"],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "GAME_TYPE": "fashion-gacha",
+        "BALANCE_MODE": "adaptive"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "adjust_gacha_rates",
+        "balance_challenge_difficulty",
+        "calculate_pity_system",
+        "optimize_rewards"
+      ]
+    },
+    "catrina-analytics": {
+      "command": "uvx",
+      "args": ["mcp-game-analytics@latest"], 
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "ANALYTICS_MODE": "real-time"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "track_player_behavior",
+        "analyze_engagement",
+        "predict_churn_risk",
+        "suggest_improvements"
+      ]
+    }
+  }
+}

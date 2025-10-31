@@ -1,0 +1,992 @@
+[
+  {
+    "id": "challenge_001",
+    "tema": "Celebración del Amanecer",
+    "descripcion": "Las almas dan la bienvenida al nuevo día con un atuendo que refleje esperanza y tradición",
+    "dificultad": 3,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.35,
+        "nombre": "Respeto a las Raíces"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.30,
+        "nombre": "Vitalidad"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.25,
+        "nombre": "Gracia"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.10,
+        "nombre": "Toque Mágico"
+      }
+    ],
+    "tagsPreferidos": ["tradicional", "colorido", "flores", "alegre", "mañana"],
+    "oponenteIA": {
+      "nombre": "Doña Lupita",
+      "personalidad": "Abuela cariñosa y sabia",
+      "dialogoPre": "Ah, mija, ¡qué bonito te has de ver! A ver si me ganas esta vez...",
+      "dialogoPost": {
+        "victoria": "¡Ay, qué orgullosa estoy! Lo hiciste precioso, mi niña.",
+        "derrota": "No te preocupes, corazón. La práctica hace al maestro."
+      },
+      "outfitBase": ["rostro_basico_001", "cabello_trenzas_001", null, "calzado_botines_001", "joyeria_collar_perlas_001", null, "flores_cempasuchil_001", null],
+      "stats": {
+        "elegancia": 200,
+        "tradicion": 350,
+        "modernidad": 150,
+        "fantasia": 200,
+        "colorido": 300,
+        "oscuridad": 180
+      }
+    },
+    "recompensas": {
+      "petalos": 150,
+      "velas": 8,
+      "piezaNueva": true,
+      "experiencia": 100
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_002",
+    "tema": "Baile de Gala en el Panteón",
+    "descripcion": "Una noche elegante bajo las estrellas, donde las almas celebran con música y danza",
+    "dificultad": 5,
+    "criterios": [
+      {
+        "atributo": "elegancia",
+        "peso": 0.40,
+        "nombre": "Elegancia"
+      },
+      {
+        "atributo": "oscuridad",
+        "peso": 0.30,
+        "nombre": "Atmósfera Nocturna"
+      },
+      {
+        "atributo": "tradicion",
+        "peso": 0.20,
+        "nombre": "Respeto Tradicional"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.10,
+        "nombre": "Toque Mágico"
+      }
+    ],
+    "tagsPreferidos": ["formal", "negro", "dorado", "elegante", "nocturno"],
+    "oponenteIA": {
+      "nombre": "Doña Carlota",
+      "personalidad": "Aristocrática y exigente",
+      "dialogoPre": "Espero que hayas traído tu mejor atuendo, querida. Esta noche solo acepto la perfección.",
+      "dialogoPost": {
+        "victoria": "Impresionante... Debo admitir que tienes buen gusto.",
+        "derrota": "Como esperaba. La elegancia no se improvisa, se cultiva."
+      },
+      "outfitBase": ["rostro_elegante_001", null, "vestido_reina_001", null, null, "sombrero_catrina_001", null, null],
+      "stats": {
+        "elegancia": 450,
+        "tradicion": 300,
+        "modernidad": 200,
+        "fantasia": 250,
+        "colorido": 200,
+        "oscuridad": 400
+      }
+    },
+    "recompensas": {
+      "petalos": 250,
+      "velas": 15,
+      "piezaNueva": true,
+      "experiencia": 200
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_003",
+    "tema": "Festival de las Mariposas",
+    "descripcion": "Celebra la migración de las mariposas monarca con un atuendo que capture su belleza celestial",
+    "dificultad": 4,
+    "criterios": [
+      {
+        "atributo": "fantasia",
+        "peso": 0.35,
+        "nombre": "Magia Natural"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.30,
+        "nombre": "Vibrante como las Alas"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.20,
+        "nombre": "Innovación"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.15,
+        "nombre": "Gracia en Vuelo"
+      }
+    ],
+    "tagsPreferidos": ["mariposas", "celestial", "magico", "naranja", "vuelo"],
+    "oponenteIA": {
+      "nombre": "Esperanza Alada",
+      "personalidad": "Espíritu libre y soñador",
+      "dialogoPre": "Las mariposas me susurran secretos del viento... ¿podrás escucharlas también?",
+      "dialogoPost": {
+        "victoria": "¡Increíble! Las mariposas han elegido volar contigo.",
+        "derrota": "No te desanimes, el vuelo se aprende con paciencia."
+      },
+      "outfitBase": [null, "cabello_corona_001", null, null, null, null, null, null],
+      "stats": {
+        "elegancia": 300,
+        "tradicion": 200,
+        "modernidad": 350,
+        "fantasia": 450,
+        "colorido": 400,
+        "oscuridad": 150
+      }
+    },
+    "recompensas": {
+      "petalos": 200,
+      "velas": 12,
+      "piezaNueva": true,
+      "experiencia": 150
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_004",
+    "tema": "Serenata en Xochimilco",
+    "descripcion": "Una noche romántica en las trajineras, donde el mariachi toca para las almas enamoradas",
+    "dificultad": 3,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.40,
+        "nombre": "Esencia Mexicana"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.25,
+        "nombre": "Alegría Festiva"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.20,
+        "nombre": "Romance"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.15,
+        "nombre": "Magia del Amor"
+      }
+    ],
+    "tagsPreferidos": ["mariachi", "charro", "rosas", "tradicional", "romantico"],
+    "oponenteIA": {
+      "nombre": "Valentina la Charra",
+      "personalidad": "Apasionada y orgullosa de sus raíces",
+      "dialogoPre": "¡Órale! A ver si tienes el corazón mexicano para competir conmigo.",
+      "dialogoPost": {
+        "victoria": "¡Qué bárbara! Tienes el alma de una verdadera charra.",
+        "derrota": "No está mal, pero te falta más corazón mexicano, mi niña."
+      },
+      "outfitBase": ["rostro_basico_001", "cabello_mariachi_001", "vestido_charra_001", "calzado_botas_charras_001", "joyeria_collar_perlas_001", "sombrero_charro_001", "flores_rosas_rojas_001", "mascota_chihuahua_001"],
+      "stats": {
+        "elegancia": 350,
+        "tradicion": 450,
+        "modernidad": 150,
+        "fantasia": 250,
+        "colorido": 400,
+        "oscuridad": 200
+      }
+    },
+    "recompensas": {
+      "petalos": 180,
+      "velas": 10,
+      "piezaNueva": true,
+      "experiencia": 120
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_005",
+    "tema": "Ritual en Teotihuacán",
+    "descripcion": "Bajo la luna llena en la pirámide del sol, los antiguos dioses despiertan",
+    "dificultad": 6,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.45,
+        "nombre": "Sabiduría Ancestral"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.30,
+        "nombre": "Poder Místico"
+      },
+      {
+        "atributo": "oscuridad",
+        "peso": 0.15,
+        "nombre": "Misterio Nocturno"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.10,
+        "nombre": "Dignidad Imperial"
+      }
+    ],
+    "tagsPreferidos": ["azteca", "jade", "plumas", "ceremonial", "sagrado"],
+    "oponenteIA": {
+      "nombre": "Itzamná el Sabio",
+      "personalidad": "Sacerdote ancestral, guardián de los secretos",
+      "dialogoPre": "Los dioses observan... ¿eres digna de portar sus símbolos sagrados?",
+      "dialogoPost": {
+        "victoria": "Los ancestros sonríen. Has honrado su memoria.",
+        "derrota": "El camino de la sabiduría es largo. Continúa aprendiendo."
+      },
+      "outfitBase": ["rostro_azteca_001", "cabello_quetzal_001", "vestido_maya_001", "calzado_cactli_001", "joyeria_collar_jade_001", "sombrero_penacho_001", null, "mascota_quetzal_001"],
+      "stats": {
+        "elegancia": 400,
+        "tradicion": 500,
+        "modernidad": 100,
+        "fantasia": 450,
+        "colorido": 300,
+        "oscuridad": 350
+      }
+    },
+    "recompensas": {
+      "petalos": 300,
+      "velas": 20,
+      "piezaNueva": true,
+      "experiencia": 250
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_006",
+    "tema": "Feria de Puebla",
+    "descripcion": "Entre los colores de la talavera y el sabor de los chiles en nogada",
+    "dificultad": 4,
+    "criterios": [
+      {
+        "atributo": "colorido",
+        "peso": 0.40,
+        "nombre": "Fiesta de Colores"
+      },
+      {
+        "atributo": "tradicion",
+        "peso": 0.30,
+        "nombre": "Artesanía Poblana"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.20,
+        "nombre": "Refinamiento"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.10,
+        "nombre": "Toque Contemporáneo"
+      }
+    ],
+    "tagsPreferidos": ["puebla", "talavera", "china", "colorido", "artesanal"],
+    "oponenteIA": {
+      "nombre": "Esperanza Poblana",
+      "personalidad": "Artesana orgullosa de su tierra",
+      "dialogoPre": "Mira nada más, ¿vienes a competir con una poblana? ¡Qué valor!",
+      "dialogoPost": {
+        "victoria": "¡Órale! Tienes buen ojo para los colores, te felicito.",
+        "derrota": "Ay, mi niña, aquí en Puebla sabemos de colores desde chiquitas."
+      },
+      "outfitBase": ["rostro_talavera_001", "cabello_trenzas_001", "vestido_china_poblana_001", "calzado_zapatillas_ballet_001", "joyeria_aretes_filigrana_001", null, "flores_nochebuena_001", null],
+      "stats": {
+        "elegancia": 320,
+        "tradicion": 400,
+        "modernidad": 200,
+        "fantasia": 250,
+        "colorido": 450,
+        "oscuridad": 150
+      }
+    },
+    "recompensas": {
+      "petalos": 220,
+      "velas": 14,
+      "piezaNueva": true,
+      "experiencia": 170
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_007",
+    "tema": "Lucha Libre Espectacular",
+    "descripcion": "En la arena, donde los héroes enmascarados luchan por la justicia",
+    "dificultad": 3,
+    "criterios": [
+      {
+        "atributo": "colorido",
+        "peso": 0.35,
+        "nombre": "Espectáculo Visual"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.30,
+        "nombre": "Drama Épico"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.20,
+        "nombre": "Entretenimiento"
+      },
+      {
+        "atributo": "tradicion",
+        "peso": 0.15,
+        "nombre": "Cultura Popular"
+      }
+    ],
+    "tagsPreferidos": ["lucha", "libre", "mascara", "colorido", "heroico"],
+    "oponenteIA": {
+      "nombre": "El Ángel Dorado",
+      "personalidad": "Luchador carismático y justiciero",
+      "dialogoPre": "¡En esta arena solo los verdaderos campeones brillan! ¿Estás lista?",
+      "dialogoPost": {
+        "victoria": "¡Increíble! Tienes el corazón de una verdadera campeona.",
+        "derrota": "No te rindas, pequeña luchadora. El camino al éxito es largo."
+      },
+      "outfitBase": ["rostro_lucha_libre_001", "cabello_basico_001", "vestido_basico_001", "calzado_basico_001", null, null, null, null],
+      "stats": {
+        "elegancia": 200,
+        "tradicion": 300,
+        "modernidad": 350,
+        "fantasia": 400,
+        "colorido": 500,
+        "oscuridad": 200
+      }
+    },
+    "recompensas": {
+      "petalos": 160,
+      "velas": 9,
+      "piezaNueva": true,
+      "experiencia": 110
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_008",
+    "tema": "Ofrenda Sagrada",
+    "descripcion": "En el altar familiar, donde los recuerdos cobran vida con amor y devoción",
+    "dificultad": 5,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.40,
+        "nombre": "Respeto Ancestral"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.25,
+        "nombre": "Conexión Espiritual"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.20,
+        "nombre": "Solemnidad"
+      },
+      {
+        "atributo": "oscuridad",
+        "peso": 0.15,
+        "nombre": "Misterio Sagrado"
+      }
+    ],
+    "tagsPreferidos": ["ofrenda", "sagrado", "cempasuchil", "velas", "ancestral"],
+    "oponenteIA": {
+      "nombre": "Abuela Remedios",
+      "personalidad": "Guardiana de las tradiciones familiares",
+      "dialogoPre": "Mija, hacer una ofrenda no es juego. Hay que hacerlo con el corazón.",
+      "dialogoPost": {
+        "victoria": "Ay, qué bonito. Los abuelitos estarían orgullosos de ti.",
+        "derrota": "No te preocupes, mi niña. Las tradiciones se aprenden con tiempo."
+      },
+      "outfitBase": ["rostro_dia_muertos_001", "cabello_catrina_clasica_001", "vestido_basico_001", "calzado_basico_001", "joyeria_rosario_001", null, "flores_cempasuchil_001", null],
+      "stats": {
+        "elegancia": 300,
+        "tradicion": 480,
+        "modernidad": 120,
+        "fantasia": 350,
+        "colorido": 300,
+        "oscuridad": 250
+      }
+    },
+    "recompensas": {
+      "petalos": 280,
+      "velas": 18,
+      "piezaNueva": true,
+      "experiencia": 220
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_009",
+    "tema": "Quinceañera Real",
+    "descripcion": "La celebración más importante, donde una niña se convierte en mujer",
+    "dificultad": 4,
+    "criterios": [
+      {
+        "atributo": "elegancia",
+        "peso": 0.35,
+        "nombre": "Princesa por un Día"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.25,
+        "nombre": "Celebración Festiva"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.25,
+        "nombre": "Sueños de Princesa"
+      },
+      {
+        "atributo": "tradicion",
+        "peso": 0.15,
+        "nombre": "Rito de Paso"
+      }
+    ],
+    "tagsPreferidos": ["quinceañera", "princesa", "gala", "celebracion", "rosa"],
+    "oponenteIA": {
+      "nombre": "Princesa Itzel",
+      "personalidad": "Quinceañera soñadora y elegante",
+      "dialogoPre": "¡Hoy es mi día especial! Espero que hayas traído tu mejor vestido.",
+      "dialogoPost": {
+        "victoria": "¡Wow! Te ves increíble, casi como una princesa de verdad.",
+        "derrota": "Estuvo bien, pero hoy yo soy la princesa de la fiesta."
+      },
+      "outfitBase": ["rostro_basico_001", "cabello_corona_001", "vestido_quinceañera_001", "calzado_zapatos_charol_001", "joyeria_collar_perlas_001", null, "flores_rosas_rojas_001", null],
+      "stats": {
+        "elegancia": 450,
+        "tradicion": 250,
+        "modernidad": 300,
+        "fantasia": 400,
+        "colorido": 350,
+        "oscuridad": 100
+      }
+    },
+    "recompensas": {
+      "petalos": 240,
+      "velas": 16,
+      "piezaNueva": true,
+      "experiencia": 190
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_010",
+    "tema": "Revolución en el Desierto",
+    "descripcion": "Cabalgando con las adelitas, luchando por la libertad bajo el sol ardiente",
+    "dificultad": 5,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.35,
+        "nombre": "Historia Patria"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.25,
+        "nombre": "Espíritu Rebelde"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.25,
+        "nombre": "Dignidad Guerrera"
+      },
+      {
+        "atributo": "oscuridad",
+        "peso": 0.15,
+        "nombre": "Tiempos Difíciles"
+      }
+    ],
+    "tagsPreferidos": ["adelita", "revolucion", "militar", "valiente", "historico"],
+    "oponenteIA": {
+      "nombre": "Coronela Juana",
+      "personalidad": "Adelita valiente y decidida",
+      "dialogoPre": "¡Órale, soldadita! A ver si tienes el valor para luchar por la patria.",
+      "dialogoPost": {
+        "victoria": "¡Qué bárbara! Tienes madera de verdadera adelita.",
+        "derrota": "No está mal, pero en la revolución se necesita más temple."
+      },
+      "outfitBase": ["rostro_basico_001", "cabello_ranchera_001", "vestido_adelita_001", "calzado_botas_charras_001", null, "sombrero_adelita_001", null, null],
+      "stats": {
+        "elegancia": 280,
+        "tradicion": 450,
+        "modernidad": 350,
+        "fantasia": 200,
+        "colorido": 250,
+        "oscuridad": 350
+      }
+    },
+    "recompensas": {
+      "petalos": 260,
+      "velas": 17,
+      "piezaNueva": true,
+      "experiencia": 210
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_011",
+    "tema": "Carnaval de Veracruz",
+    "descripcion": "Entre tambores y marimba, donde la alegría tropical se viste de colores vibrantes",
+    "dificultad": 3,
+    "criterios": [
+      {
+        "atributo": "colorido",
+        "peso": 0.45,
+        "nombre": "Explosión Tropical"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.25,
+        "nombre": "Ritmo Contemporáneo"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.20,
+        "nombre": "Magia Caribeña"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.10,
+        "nombre": "Gracia Danzante"
+      }
+    ],
+    "tagsPreferidos": ["carnaval", "tropical", "plumas", "brillante", "festivo"],
+    "oponenteIA": {
+      "nombre": "Reina Coral",
+      "personalidad": "Bailarina tropical llena de energía",
+      "dialogoPre": "¡Ay, qué rico! ¿Vienes a bailar conmigo en este carnaval? ¡Dale que empezamos!",
+      "dialogoPost": {
+        "victoria": "¡Órale! Bailas mejor que las sirenas del Golfo, mi niña.",
+        "derrota": "No está mal, pero aquí en Veracruz el ritmo se lleva en la sangre."
+      },
+      "outfitBase": ["rostro_basico_001", "cabello_plumas_001", "vestido_carnaval_001", "calzado_sandalias_001", "joyeria_collar_caracolas_001", "sombrero_plumas_001", "flores_hibisco_001", "mascota_loro_001"],
+      "stats": {
+        "elegancia": 250,
+        "tradicion": 200,
+        "modernidad": 400,
+        "fantasia": 350,
+        "colorido": 500,
+        "oscuridad": 100
+      }
+    },
+    "recompensas": {
+      "petalos": 170,
+      "velas": 11,
+      "piezaNueva": true,
+      "experiencia": 130
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_012",
+    "tema": "Mercado de Oaxaca",
+    "descripcion": "Entre textiles zapotecos y el aroma del mole, donde la artesanía cobra vida",
+    "dificultad": 4,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.40,
+        "nombre": "Sabiduría Zapoteca"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.30,
+        "nombre": "Textiles Ancestrales"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.20,
+        "nombre": "Dignidad Indígena"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.10,
+        "nombre": "Espíritu Ancestral"
+      }
+    ],
+    "tagsPreferidos": ["oaxaca", "zapoteco", "textil", "artesanal", "indigena"],
+    "oponenteIA": {
+      "nombre": "Maestra Citlali",
+      "personalidad": "Tejedora zapoteca, guardiana de tradiciones",
+      "dialogoPre": "Niña, los hilos cuentan historias. ¿Sabes escuchar lo que dice tu atuendo?",
+      "dialogoPost": {
+        "victoria": "Qué bonito, has entendido el lenguaje de los colores ancestrales.",
+        "derrota": "No te desanimes, mija. Los secretos del telar se aprenden con paciencia."
+      },
+      "outfitBase": ["rostro_zapoteco_001", "cabello_trenzas_flores_001", "vestido_huipil_001", "calzado_huaraches_001", "joyeria_collar_jade_001", null, "flores_bugambilia_001", null],
+      "stats": {
+        "elegancia": 300,
+        "tradicion": 480,
+        "modernidad": 150,
+        "fantasia": 280,
+        "colorido": 420,
+        "oscuridad": 180
+      }
+    },
+    "recompensas": {
+      "petalos": 230,
+      "velas": 15,
+      "piezaNueva": true,
+      "experiencia": 180
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_013",
+    "tema": "Noche de Brujas en Catemaco",
+    "descripcion": "Donde la magia ancestral se encuentra con los misterios de la noche",
+    "dificultad": 6,
+    "criterios": [
+      {
+        "atributo": "oscuridad",
+        "peso": 0.40,
+        "nombre": "Poder de las Sombras"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.35,
+        "nombre": "Magia Ancestral"
+      },
+      {
+        "atributo": "tradicion",
+        "peso": 0.15,
+        "nombre": "Sabiduría Oculta"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.10,
+        "nombre": "Gracia Misteriosa"
+      }
+    ],
+    "tagsPreferidos": ["bruja", "magia", "negro", "misterioso", "nocturno"],
+    "oponenteIA": {
+      "nombre": "Bruja Xochiquetzal",
+      "personalidad": "Hechicera poderosa y enigmática",
+      "dialogoPre": "Las sombras me susurran tu nombre... ¿Tienes el valor de enfrentar la verdadera magia?",
+      "dialogoPost": {
+        "victoria": "Impresionante... El poder fluye a través de ti como la luna llena.",
+        "derrota": "La magia no se domina en una noche, pequeña aprendiz."
+      },
+      "outfitBase": ["rostro_bruja_001", "cabello_negro_largo_001", "vestido_bruja_001", "calzado_botas_altas_001", "joyeria_amuleto_001", "sombrero_bruja_001", null, "mascota_gato_negro_001"],
+      "stats": {
+        "elegancia": 350,
+        "tradicion": 300,
+        "modernidad": 200,
+        "fantasia": 500,
+        "colorido": 150,
+        "oscuridad": 480
+      }
+    },
+    "recompensas": {
+      "petalos": 320,
+      "velas": 22,
+      "piezaNueva": true,
+      "experiencia": 280
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_014",
+    "tema": "Fiesta en Las Pozas",
+    "descripcion": "En el jardín surrealista de Edward James, donde la naturaleza y el arte se fusionan",
+    "dificultad": 5,
+    "criterios": [
+      {
+        "atributo": "fantasia",
+        "peso": 0.40,
+        "nombre": "Surrealismo Viviente"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.30,
+        "nombre": "Arte Vanguardista"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.20,
+        "nombre": "Sofisticación Artística"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.10,
+        "nombre": "Paleta Natural"
+      }
+    ],
+    "tagsPreferidos": ["surrealista", "artistico", "naturaleza", "moderno", "escultura"],
+    "oponenteIA": {
+      "nombre": "Musa Surrealista",
+      "personalidad": "Artista visionaria y excéntrica",
+      "dialogoPre": "En este jardín de sueños, solo los verdaderos artistas pueden florecer. ¿Eres una de ellos?",
+      "dialogoPost": {
+        "victoria": "¡Magnífico! Has capturado la esencia del arte viviente.",
+        "derrota": "El arte verdadero requiere más que belleza, requiere alma."
+      },
+      "outfitBase": ["rostro_artistico_001", "cabello_vanguardista_001", "vestido_escultura_001", "calzado_artistico_001", "joyeria_moderna_001", null, "flores_exoticas_001", null],
+      "stats": {
+        "elegancia": 400,
+        "tradicion": 150,
+        "modernidad": 450,
+        "fantasia": 480,
+        "colorido": 300,
+        "oscuridad": 220
+      }
+    },
+    "recompensas": {
+      "petalos": 270,
+      "velas": 19,
+      "piezaNueva": true,
+      "experiencia": 240
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_015",
+    "tema": "Día de la Candelaria",
+    "descripcion": "Celebrando la presentación del niño Jesús con tamales y tradición familiar",
+    "dificultad": 2,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.50,
+        "nombre": "Fe y Tradición"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.25,
+        "nombre": "Solemnidad Festiva"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.15,
+        "nombre": "Alegría Familiar"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.10,
+        "nombre": "Bendición Divina"
+      }
+    ],
+    "tagsPreferidos": ["candelaria", "religioso", "familiar", "blanco", "tradicional"],
+    "oponenteIA": {
+      "nombre": "Comadre Esperanza",
+      "personalidad": "Devota y organizadora de festividades",
+      "dialogoPre": "Ay, mija, ¿vienes a celebrar con nosotros? Que Dios te bendiga en esta competencia.",
+      "dialogoPost": {
+        "victoria": "¡Qué bonito! Se ve que tienes fe y buen corazón, hijita.",
+        "derrota": "No te preocupes, mi niña. Lo importante es participar con devoción."
+      },
+      "outfitBase": ["rostro_devoto_001", "cabello_recogido_001", "vestido_blanco_001", "calzado_formal_001", "joyeria_cruz_001", null, "flores_azucenas_001", null],
+      "stats": {
+        "elegancia": 300,
+        "tradicion": 450,
+        "modernidad": 100,
+        "fantasia": 200,
+        "colorido": 250,
+        "oscuridad": 80
+      }
+    },
+    "recompensas": {
+      "petalos": 120,
+      "velas": 6,
+      "piezaNueva": true,
+      "experiencia": 80
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_016",
+    "tema": "Festival Cervantino",
+    "descripcion": "En Guanajuato, donde el arte y la cultura mundial se dan cita en callejones coloniales",
+    "dificultad": 4,
+    "criterios": [
+      {
+        "atributo": "elegancia",
+        "peso": 0.35,
+        "nombre": "Sofisticación Cultural"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.30,
+        "nombre": "Arte Internacional"
+      },
+      {
+        "atributo": "tradicion",
+        "peso": 0.20,
+        "nombre": "Herencia Colonial"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.15,
+        "nombre": "Creatividad Artística"
+      }
+    ],
+    "tagsPreferidos": ["cervantino", "cultural", "colonial", "artistico", "internacional"],
+    "oponenteIA": {
+      "nombre": "Dama Cervantes",
+      "personalidad": "Crítica de arte refinada y culta",
+      "dialogoPre": "En este festival solo se aprecia el arte más refinado. Espero estar a la altura.",
+      "dialogoPost": {
+        "victoria": "Exquisito... Tienes el gusto de una verdadera conocedora del arte.",
+        "derrota": "Interesante propuesta, pero le falta refinamiento cultural."
+      },
+      "outfitBase": ["rostro_refinado_001", "cabello_elegante_001", "vestido_colonial_001", "calzado_epoca_001", "joyeria_perlas_001", null, null, null],
+      "stats": {
+        "elegancia": 450,
+        "tradicion": 350,
+        "modernidad": 400,
+        "fantasia": 300,
+        "colorido": 280,
+        "oscuridad": 200
+      }
+    },
+    "recompensas": {
+      "petalos": 210,
+      "velas": 13,
+      "piezaNueva": true,
+      "experiencia": 160
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_017",
+    "tema": "Noche de Rábanos",
+    "descripcion": "En Oaxaca, donde los rábanos se convierten en arte efímero lleno de creatividad",
+    "dificultad": 3,
+    "criterios": [
+      {
+        "atributo": "fantasia",
+        "peso": 0.40,
+        "nombre": "Creatividad Artesanal"
+      },
+      {
+        "atributo": "tradicion",
+        "peso": 0.30,
+        "nombre": "Tradición Oaxaqueña"
+      },
+      {
+        "atributo": "colorido",
+        "peso": 0.20,
+        "nombre": "Fiesta Navideña"
+      },
+      {
+        "atributo": "modernidad",
+        "peso": 0.10,
+        "nombre": "Innovación Artística"
+      }
+    ],
+    "tagsPreferidos": ["rabanos", "oaxaca", "navidad", "artesanal", "creativo"],
+    "oponenteIA": {
+      "nombre": "Maestra Soledad",
+      "personalidad": "Artesana experta en tradiciones navideñas",
+      "dialogoPre": "Mira, niña, aquí se necesita mucha creatividad. ¿Tienes manos de artista?",
+      "dialogoPost": {
+        "victoria": "¡Qué bonito trabajo! Tienes el don de convertir lo simple en arte.",
+        "derrota": "No está mal, pero la creatividad se cultiva con los años, mi niña."
+      },
+      "outfitBase": ["rostro_artesana_001", "cabello_trenzas_001", "vestido_navideño_001", "calzado_comodo_001", "joyeria_artesanal_001", null, "flores_nochebuena_001", null],
+      "stats": {
+        "elegancia": 250,
+        "tradicion": 400,
+        "modernidad": 200,
+        "fantasia": 450,
+        "colorido": 380,
+        "oscuridad": 120
+      }
+    },
+    "recompensas": {
+      "petalos": 180,
+      "velas": 10,
+      "piezaNueva": true,
+      "experiencia": 140
+    },
+    "completed": false,
+    "bestScore": 0
+  },
+  {
+    "id": "challenge_018",
+    "tema": "Equinoccio en Chichén Itzá",
+    "descripcion": "Cuando Kukulkán desciende por la pirámide, marcando el equilibrio perfecto",
+    "dificultad": 7,
+    "criterios": [
+      {
+        "atributo": "tradicion",
+        "peso": 0.45,
+        "nombre": "Sabiduría Maya"
+      },
+      {
+        "atributo": "fantasia",
+        "peso": 0.35,
+        "nombre": "Poder Cósmico"
+      },
+      {
+        "atributo": "elegancia",
+        "peso": 0.15,
+        "nombre": "Dignidad Celestial"
+      },
+      {
+        "atributo": "oscuridad",
+        "peso": 0.05,
+        "nombre": "Misterio Ancestral"
+      }
+    ],
+    "tagsPreferidos": ["maya", "equinoccio", "kukulkan", "ceremonial", "cosmico"],
+    "oponenteIA": {
+      "nombre": "Sacerdotisa Itzamná",
+      "personalidad": "Guardiana de los secretos cósmicos mayas",
+      "dialogoPre": "Los astros se alinean... ¿Eres digna de recibir la sabiduría de Kukulkán?",
+      "dialogoPost": {
+        "victoria": "Los dioses han hablado. Eres una elegida de los cielos.",
+        "derrota": "El cosmos requiere más preparación. Continúa tu camino, joven buscadora."
+      },
+      "outfitBase": ["rostro_maya_001", "cabello_penacho_001", "vestido_ceremonial_001", "calzado_ritual_001", "joyeria_jade_001", "sombrero_penacho_real_001", null, "mascota_quetzal_dorado_001"],
+      "stats": {
+        "elegancia": 420,
+        "tradicion": 500,
+        "modernidad": 80,
+        "fantasia": 480,
+        "colorido": 350,
+        "oscuridad": 300
+      }
+    },
+    "recompensas": {
+      "petalos": 350,
+      "velas": 25,
+      "piezaNueva": true,
+      "experiencia": 320
+    },
+    "completed": false,
+    "bestScore": 0
+  }
+]

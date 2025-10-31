@@ -1,0 +1,144 @@
+{
+  "hooks": [
+    {
+      "id": "outfit-validator",
+      "name": "Validador de Outfits",
+      "trigger": "onOutfitChange",
+      "condition": "outfit.pieces.length > 0",
+      "action": "validateOutfitCombination",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Valida que las combinaciones de outfit sean culturalmente apropiadas",
+      "validation": {
+        "requiredSlots": ["rostro", "vestido"],
+        "culturalThemes": ["tradicional", "elegante", "moderno", "fantasía"],
+        "colorHarmony": true
+      }
+    },
+    {
+      "id": "challenge-difficulty-adjuster",
+      "name": "Ajustador de Dificultad",
+      "trigger": "onChallengeComplete",
+      "condition": "challenge.completed === true",
+      "action": "adjustNextChallengeDifficulty",
+      "priority": "high",
+      "enabled": true,
+      "description": "Ajusta automáticamente la dificultad del siguiente desafío",
+      "parameters": {
+        "winStreakThreshold": 3,
+        "lossStreakThreshold": 2,
+        "difficultyStep": 0.15,
+        "maxDifficulty": 6,
+        "minDifficulty": 1
+      }
+    },
+    {
+      "id": "collection-progress-tracker",
+      "name": "Rastreador de Progreso",
+      "trigger": "onPieceUnlocked",
+      "condition": "piece.rarity >= 'epic'",
+      "action": "trackCollectionProgress",
+      "priority": "low",
+      "enabled": true,
+      "description": "Rastrea el progreso de la colección y sugiere próximos objetivos",
+      "tracking": {
+        "rarityWeights": {
+          "common": 1,
+          "rare": 2,
+          "epic": 5,
+          "legendary": 10,
+          "mythic": 20
+        },
+        "completionRewards": true
+      }
+    },
+    {
+      "id": "spanish-dialogue-checker",
+      "name": "Verificador de Diálogos",
+      "trigger": "onDialogueGenerated",
+      "condition": "dialogue.language === 'es'",
+      "action": "validateSpanishDialogue",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Verifica la calidad y autenticidad de los diálogos en español",
+      "validation": {
+        "grammarCheck": true,
+        "culturalContext": true,
+        "formalityLevel": "respectful",
+        "mexicanVariant": true
+      }
+    },
+    {
+      "id": "performance-optimizer",
+      "name": "Optimizador de Rendimiento",
+      "trigger": "onFrameRateChange",
+      "condition": "frameRate < 30",
+      "action": "optimizeGamePerformance",
+      "priority": "high",
+      "enabled": true,
+      "description": "Optimiza automáticamente el rendimiento cuando baja el FPS",
+      "optimizations": {
+        "reduceParticles": true,
+        "lowerTextureQuality": false,
+        "disableAnimations": false,
+        "enablePerformanceMode": true
+      }
+    },
+    {
+      "id": "achievement-progress-notifier",
+      "name": "Notificador de Logros",
+      "trigger": "onAchievementProgress",
+      "condition": "progress.percentage >= 75",
+      "action": "notifyAchievementNearCompletion",
+      "priority": "low",
+      "enabled": true,
+      "description": "Notifica cuando un logro está cerca de completarse",
+      "notification": {
+        "showToast": true,
+        "playSound": true,
+        "culturalMessage": true
+      }
+    },
+    {
+      "id": "seasonal-content-activator",
+      "name": "Activador de Contenido Estacional",
+      "trigger": "onDateChange",
+      "condition": "isNearDiaDeMuertos(currentDate)",
+      "action": "activateSeasonalContent",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Activa contenido especial durante fechas importantes",
+      "seasons": {
+        "diaDeMuertos": {
+          "startDate": "2024-10-28",
+          "endDate": "2024-11-02",
+          "specialRewards": true,
+          "enhancedRates": true
+        }
+      }
+    },
+    {
+      "id": "memory-usage-monitor",
+      "name": "Monitor de Memoria",
+      "trigger": "onMemoryUsageChange",
+      "condition": "memoryUsage > 80",
+      "action": "optimizeMemoryUsage",
+      "priority": "critical",
+      "enabled": true,
+      "description": "Monitorea y optimiza el uso de memoria del juego",
+      "cleanup": {
+        "clearUnusedAssets": true,
+        "compressTextures": true,
+        "garbageCollect": true
+      }
+    }
+  ],
+  "gameSettings": {
+    "enableAutoOptimization": true,
+    "culturalValidation": true,
+    "performanceMonitoring": true,
+    "achievementTracking": true,
+    "seasonalContent": true,
+    "memoryManagement": true
+  }
+}

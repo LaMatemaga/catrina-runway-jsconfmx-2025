@@ -1,0 +1,121 @@
+{
+  "hooks": [
+    {
+      "id": "frustration-mitigation",
+      "name": "Sistema Anti-Frustración",
+      "trigger": "onChallengeComplete",
+      "condition": "consecutiveLosses >= 3",
+      "action": "reduceDifficultyAndEncourage",
+      "priority": "high",
+      "enabled": true,
+      "description": "Detecta frustración del jugador y ajusta dificultad automáticamente"
+    },
+    {
+      "id": "mastery-detection",
+      "name": "Detector de Dominio",
+      "trigger": "onChallengeComplete", 
+      "condition": "consecutiveWins >= 5 && avgScore > 85",
+      "action": "increaseDifficultyGradually",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Aumenta desafío cuando el jugador domina el juego"
+    },
+    {
+      "id": "gacha-pity-soft-legendary",
+      "name": "Pity Suave Legendario",
+      "trigger": "onGachaPull",
+      "condition": "pullsSinceLegendary >= 75",
+      "action": "increaseLegendaryPityRates",
+      "priority": "high",
+      "enabled": true,
+      "description": "Aumenta gradualmente probabilidad legendaria después de 75 pulls"
+    },
+    {
+      "id": "gacha-pity-hard-legendary", 
+      "name": "Pity Duro Legendario",
+      "trigger": "onGachaPull",
+      "condition": "pullsSinceLegendary >= 90",
+      "action": "guaranteeLegendaryNext",
+      "priority": "critical",
+      "enabled": true,
+      "description": "Garantiza legendario en el siguiente pull después de 90 intentos"
+    },
+    {
+      "id": "gacha-pity-epic",
+      "name": "Pity Épico",
+      "trigger": "onGachaPull",
+      "condition": "pullsSinceEpicOrBetter >= 10",
+      "action": "guaranteeEpicMinimum",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Garantiza mínimo épico después de 10 pulls sin épico/legendario"
+    },
+    {
+      "id": "achievement-auto-check",
+      "name": "Verificador Automático de Logros",
+      "trigger": "onGameStateChange",
+      "condition": "always",
+      "action": "checkAndUnlockAchievements",
+      "priority": "low",
+      "enabled": true,
+      "description": "Verifica automáticamente logros después de cada cambio de estado"
+    },
+    {
+      "id": "collection-balance",
+      "name": "Balanceador de Colección",
+      "trigger": "onRewardGeneration",
+      "condition": "missingSlots.length > 0",
+      "action": "prioritizeMissingSlots",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Prioriza recompensas de slots faltantes en la colección"
+    },
+    {
+      "id": "whale-detection",
+      "name": "Detector de Whale Behavior",
+      "trigger": "onCurrencySpent",
+      "condition": "dailySpent > 500 || totalSpent > 1000",
+      "action": "activateVIPBenefits",
+      "priority": "medium",
+      "enabled": true,
+      "description": "Activa beneficios especiales para jugadores que gastan mucho"
+    },
+    {
+      "id": "comeback-system",
+      "name": "Sistema de Regreso",
+      "trigger": "onLogin",
+      "condition": "daysSinceLastLogin >= 3",
+      "action": "offerComebackBonuses",
+      "priority": "high",
+      "enabled": true,
+      "description": "Ofrece bonificaciones a jugadores que regresan después de ausencia"
+    },
+    {
+      "id": "auto-save-enhanced",
+      "name": "Auto-Guardado Mejorado",
+      "trigger": "onOutfitChange",
+      "condition": "always",
+      "action": "saveProgressWithBackup",
+      "priority": "critical",
+      "enabled": true,
+      "description": "Guarda automáticamente el progreso con respaldo en la nube"
+    },
+    {
+      "id": "engagement-monitor",
+      "name": "Monitor de Engagement",
+      "trigger": "onSessionEnd",
+      "condition": "always",
+      "action": "analyzeEngagementMetrics",
+      "priority": "low",
+      "enabled": true,
+      "description": "Analiza métricas de engagement para optimizar experiencia"
+    }
+  ],
+  "globalSettings": {
+    "maxConcurrentHooks": 5,
+    "hookTimeout": 30000,
+    "retryAttempts": 3,
+    "logLevel": "info",
+    "enableAnalytics": true
+  }
+}
